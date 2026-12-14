@@ -2,7 +2,7 @@
 
 Repositorio de apoyo del brochure del evento académico **VisionMed AI Summit 2027**, elaborado para la **Evaluación Integral** de ISIL.
 
-**Autor:** Bryan Pérez Aquino
+**Autor:** Bryan Perez Aquino
 **Institución:** ISIL, Lima, Perú
 **Fecha de la búsqueda:** diciembre de 2026
 
