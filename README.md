@@ -36,11 +36,11 @@ Ordenados por *Cited by (highest)* en Scopus:
 
 | # | Artículo | Fuente | Año | Citas | DOI | PDF |
 |---|----------|--------|-----|-------|-----|-----|
-| 1 | Rethinking dice loss for medical image segmentation | Proc. IEEE International Conference on Data Mining (ICDM) | 2020 | 322 | [10.1109/ICDM50108.2020.00094](https://doi.org/10.1109/ICDM50108.2020.00094) | Pendiente: acceso restringido |
-| 2 | Coronary angiography image segmentation based on PSPNet | Computer Methods and Programs in Biomedicine | 2021 | 187 | [10.1016/j.cmpb.2020.105897](https://doi.org/10.1016/j.cmpb.2020.105897) | Pendiente: acceso restringido |
-| 3 | Explainable AI in medical imaging: an interpretable and collaborative federated learning model for brain tumor classification | Frontiers in Oncology | 2025 | 85 | [10.3389/fonc.2025.1535478](https://doi.org/10.3389/fonc.2025.1535478) | Incluido (acceso abierto) |
+| 1 | Rethinking dice loss for medical image segmentation | Proc. IEEE International Conference on Data Mining (ICDM) | 2020 | 322 | [10.1109/ICDM50108.2020.00094](https://doi.org/10.1109/ICDM50108.2020.00094) | [PDF](articulos/1_rethinking-dice-loss.pdf) |
+| 2 | Coronary angiography image segmentation based on PSPNet | Computer Methods and Programs in Biomedicine | 2021 | 187 | [10.1016/j.cmpb.2020.105897](https://doi.org/10.1016/j.cmpb.2020.105897) | [PDF](articulos/2_coronary-angiography-pspnet.pdf) |
+| 3 | Explainable AI in medical imaging: an interpretable and collaborative federated learning model for brain tumor classification | Frontiers in Oncology | 2025 | 85 | [10.3389/fonc.2025.1535478](https://doi.org/10.3389/fonc.2025.1535478) | [PDF](articulos/3_explainable-ai-federated-learning.pdf) |
 
-**Nota sobre el acceso:** los artículos 1 y 2 están bajo suscripción (editoriales IEEE y Elsevier) y no se pudo acceder al texto completo. Se verificó con Unpaywall que el artículo 2 no tiene versión de acceso abierto. Se solicitó una copia a los autores; el PDF se añadirá al repositorio cuando se reciba.
+Los 3 PDF están en la carpeta [`articulos/`](articulos/) y se incluyen únicamente con fines académicos.
 
 ## 4. Autores con mayor impacto (índice h en Scopus)
 
@@ -74,5 +74,8 @@ Los índices h y el número de documentos corresponden a los perfiles de autor d
 .
 ├── README.md
 ├── export_...csv        # Resultados de Scopus (29 documentos)
-└── articulos/           # PDF de los artículos más citados
+└── articulos/
+    ├── 1_rethinking-dice-loss.pdf
+    ├── 2_coronary-angiography-pspnet.pdf
+    └── 3_explainable-ai-federated-learning.pdf
 ```
